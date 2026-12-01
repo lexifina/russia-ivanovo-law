@@ -1,6 +1,6 @@
 # Ivanovo Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 12 versions, from 2026-02-04 (latest in force: 2026-11-19) · <http://publication.pravo.gov.ru/documents/block/region37>
+Законы 2026 · 13 versions, from 2026-02-04 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region37>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -68,6 +68,14 @@
 | Закон № 65-ОЗ | [65-oz.md](65-oz.md) | 1 | 2026-11-06 |
 | Закон № 66-ОЗ | [66-oz.md](66-oz.md) | 1 | 2026-11-06 |
 | Закон № 67-ОЗ | [67-oz.md](67-oz.md) | 1 | 2026-11-19 |
+| Закон № 68-ОЗ | [68-oz.md](68-oz.md) | 1 | 2026-11-30 |
+| Закон № 69-ОЗ | [69-oz.md](69-oz.md) | 1 | 2026-11-30 |
 | Закон № 7-ОЗ | [7-oz.md](7-oz.md) | 1 | 2026-03-04 |
+| Закон № 70-ОЗ | [70-oz.md](70-oz.md) | 1 | 2026-11-30 |
+| Закон № 71-ОЗ | [71-oz.md](71-oz.md) | 1 | 2026-11-30 |
+| Закон № 72-ОЗ | [72-oz.md](72-oz.md) | 1 | 2026-11-30 |
+| Закон № 73-ОЗ | [73-oz.md](73-oz.md) | 1 | 2026-11-30 |
+| Закон № 74-ОЗ | [74-oz.md](74-oz.md) | 1 | 2026-11-30 |
+| Закон № 75-ОЗ | [75-oz.md](75-oz.md) | 1 | 2026-11-30 |
 | Закон № 8-ОЗ | [8-oz.md](8-oz.md) | 1 | 2026-03-04 |
 | Закон № 9-ОЗ | [9-oz.md](9-oz.md) | 1 | 2026-04-01 |
