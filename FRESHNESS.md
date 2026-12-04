@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Ivanovo Oblast: Official Internet Portal of Legal Information (region37) · `russia/ivanovo/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-03 05:24 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-04 05:24 UTC**.
 - Acts held here: 1 207; current at the source: 1 207; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
