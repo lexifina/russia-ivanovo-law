@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:20:19Z",
+ "generated": "2026-12-07T06:16:51Z",
  "latest": {
   "pravo-ivanovo|russia/ivanovo/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1207,
     "source_in_scope": 1207
    },
-   "check_id": "ru-pravo-ivanovo-20261206T053341Z",
+   "check_id": "ru-pravo-ivanovo-20261207T053114Z",
    "commits": null,
    "corpus": "russia/ivanovo/acts",
    "error": null,
-   "finished": "2026-12-06T05:34:18Z",
+   "finished": "2026-12-07T05:31:50Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region37: 1207 law-type documents listed (every page read); 1207 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1207 law-type documents in block region37; newest published 2026-11-30",
    "source": "pravo-ivanovo",
-   "started": "2026-12-06T05:33:41Z",
+   "started": "2026-12-07T05:31:14Z",
    "unexplained": 0,
    "update": {
     "parts": []
