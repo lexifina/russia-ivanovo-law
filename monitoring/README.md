@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ivanovo Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:13 UTC, Ivanovo Oblast: Official Internet Portal of Legal Information (region37): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:04 UTC, Ivanovo Oblast: Official Internet Portal of Legal Information (region37): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Ivanovo Oblast: Official Internet Portal of Legal Information (region37)](http://publication.pravo.gov.ru/documents/block/region37) | `zakony-<year>/` | daily | 2026-12-10 00:13 UTC | no change | watched |
+| [Ivanovo Oblast: Official Internet Portal of Legal Information (region37)](http://publication.pravo.gov.ru/documents/block/region37) | `zakony-<year>/` | daily | 2026-12-10 00:13 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:04](checks/2026-12.md#ru-pravo-ivanovo-20261211t150432z) | pravo-ivanovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:04](checks/2026-12.md#ru-pravo-ivanovo-20261211t140433z) | pravo-ivanovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:04](checks/2026-12.md#ru-pravo-ivanovo-20261211t130450z) | pravo-ivanovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:04](checks/2026-12.md#ru-pravo-ivanovo-20261211t120441z) | pravo-ivanovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:19](checks/2026-12.md#ru-pravo-ivanovo-20261211t111930z) | pravo-ivanovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:04](checks/2026-12.md#ru-pravo-ivanovo-20261211t100436z) | pravo-ivanovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:04](checks/2026-12.md#ru-pravo-ivanovo-20261211t090438z) | pravo-ivanovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:12](checks/2026-12.md#ru-pravo-ivanovo-20261211t051208z) | pravo-ivanovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:12](checks/2026-12.md#ru-pravo-ivanovo-20261210t001244z) | pravo-ivanovo | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:20](checks/2026-12.md#ru-pravo-ivanovo-20261209t152046z) | pravo-ivanovo | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:29](checks/2026-12.md#ru-pravo-ivanovo-20261208t052957z) | pravo-ivanovo | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
