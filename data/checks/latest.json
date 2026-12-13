@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T15:07:09Z",
+ "generated": "2026-12-13T15:07:42Z",
  "latest": {
   "pravo-ivanovo|russia/ivanovo/acts": {
-   "attempt": 9,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-ivanovo-20261212T150429Z",
+   "check_id": "ru-pravo-ivanovo-20261213T150432Z",
    "commits": null,
    "corpus": "russia/ivanovo/acts",
    "error": "RuntimeError: russia-ivanovo-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-12T15:04:30Z",
+   "finished": "2026-12-13T15:04:35Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-ivanovo",
-   "started": "2026-12-12T15:04:29Z",
+   "started": "2026-12-13T15:04:32Z",
    "unexplained": 0,
    "verify": null
   }
